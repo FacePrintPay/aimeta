@@ -73,3 +73,5 @@ tmp/
 temp/
 .env.tokens
 *.secret
+.vercel
+*.bak
