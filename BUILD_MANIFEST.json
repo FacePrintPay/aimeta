@@ -1,0 +1,11 @@
+{
+  "node": "aimeta",
+  "repo": "FacePrintPay/aimeta",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/aimeta_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 56,
+  "ts": "2026-12-16T12:58:17Z"
+}

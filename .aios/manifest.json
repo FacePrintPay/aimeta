@@ -1,17 +1,23 @@
 {
-  "project": "aimeta",
-  "tagline": "AI OS runtime",
-  "ai_os": true,
-  "layers": {
-    "ui": ["TypeScript", "HTML", "CSS"],
-    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
-    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
-    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  "service": "aimeta",
+  "repo": "FacePrintPay/aimeta",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_2_DOMAIN_ENGINES",
+  "schema_role": "Backend compute, FastAPI microservice & sovereign engine.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=aimeta&repo=FacePrintPay/aimeta",
+  "system_graph_webview": "https://github.io?node=aimeta&repo=FacePrintPay/aimeta",
+  "stack": {
+    "Python": 1,
+    "HTML": 18,
+    "CSS": 2,
+    "JS": 6,
+    "SQL": 1,
+    "Shell": 3
   },
-  "agents": [
-    "Security controls",
-    "Memory orchestration",
-    "Tool routing",
-    "Governed execution"
-  ]
+  "updated_at": "2026-12-16T12:58:17Z"
 }
