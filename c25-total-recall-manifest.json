@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/aimeta",
+  "stack": [
+    ".html(20)",
+    ".json(13)",
+    ".js(7)",
+    ".sh(5)"
+  ],
+  "what_it_does": "The AI Metaverse Project is an ambitious initiative to create a virtual world powered by artificial intelligence. This immersive environment will enable users to interact with each other and with AI-powered entities in a realistic and engaging way. The project aims to revolutionize the way we interact with technology and with each other.",
+  "file_count": 68,
+  "gh_pages_url": "https://faceprintpay.github.io/aimeta/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/aimetaverse/deploy.sh",
+    "recovered://ALL-FILES/downloads/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/aimetaverse/README.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/00_MANIFEST.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/02_sovereign_gtp_system_fix_setup.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/03_sovereign_gtp_troubleshooting_guide.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/06_quick_fix_for_current_errors.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/09_quick_command_shortcuts.md"
+  ],
+  "synced_at": "2026-12-21T21:16:20.779364"
+}
